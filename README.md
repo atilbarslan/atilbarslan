@@ -1,6 +1,6 @@
 # Atıl Arslan
 
-Python backend developer with a physics degree (METU) and a background in UAV flight operations. I build backends with FastAPI and PostgreSQL, and I put tests, measurements and known limits in writing.
+Python backend developer with a physics degree (METU) and a background in UAV flight operations. I build backends with FastAPI and PostgreSQL and I put tests, measurements and known limits in writing.
 
 ## Projects
 
