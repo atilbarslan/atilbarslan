@@ -14,7 +14,7 @@ Note: this account was opened in October 2026. Shuttle & Valet Ops was developed
 
 ## Before software
 
-UAV pilot training (top of class) and instructor pilot for MALE-class UAS at a UAV manufacturer in Türkiye; penetration testing internship at BGA Security (highest-scoring intern); volunteer graduate researcher in a luminescence lab at METU.
+UAV pilot training (top of class) and instructor pilot for MALE-class UAS at a UAV manufacturer in Türkiye; penetration testing internship at a security company (highest-scoring intern); unpaid research assistant in a luminescence lab at METU.
 
 ## Contact
 
